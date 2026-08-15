@@ -1,0 +1,9 @@
+../Core/Src/bargraph.c:32:6:Bargraph_Init	1
+../Core/Src/bargraph.c:68:6:Bargraph_Init_Custom	1
+../Core/Src/bargraph.c:77:6:Bargraph_Update	2
+../Core/Src/bargraph.c:109:6:Bargraph_Update_With_Text	2
+../Core/Src/bargraph.c:145:6:Bargraph_Update_Smart	2
+../Core/Src/bargraph.c:158:6:Bargraph_Clear	1
+../Core/Src/bargraph.c:174:9:Bargraph_ADC_To_Percent	1
+../Core/Src/bargraph.c:184:13:Bargraph_Draw_Frame	1
+../Core/Src/bargraph.c:207:13:Bargraph_Draw_Fill	3
